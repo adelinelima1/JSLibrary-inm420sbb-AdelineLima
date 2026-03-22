@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Discover Rio | Travel Guide</title>
+        <meta name="description" content="A modern travel page for Rio de Janeiro featuring a responsive slider, animated sections, image gallery, and interactive map.">
+
+        <link rel="stylesheet" href="css/style.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+        <!-- Glide -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.theme.min.css">
+
+        <!-- Lightbox -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css">
+
+        <!-- AOS -->
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+        <!-- Leaflet -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+    </head>
+    <body>
+        <header class="site-header">
+            <nav class="nav shell">
+            <a href="#top" class="brand">Discover Rio</a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="site-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="site-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#highlights">Highlights</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#map-section">Map</a></li>
+                <li><a href="#plan">Plan</a></li>
+            </ul>
+            </nav>
+        </header>
+
+        <main id="top">
+            <!-- HERO -->
+            <section class="hero">
+                <div class="glide hero-slider" aria-label="Rio travel images">
+                    <div class="glide__track" data-glide-el="track">
+                        <ul class="glide__slides">
+                            <li class="glide__slide hero-slide slide-1">
+                                <div class="hero-overlay">
+                                    <div class="shell hero-inner">
+                                        <div class="hero-copy" data-aos="fade-up">
+                                            <p class="hero-kicker">Brazil • Coastal Escape</p>
+                                            <h1>Rio de Janeiro</h1>
+                                            <p class="hero-text">
+                                            A vibrant destination where beaches, mountains, landmarks,
+                                            and city culture come together in one unforgettable trip.</p>
+
+                                            <div class="hero-actions">
+                                                <a href="#plan" class="btn btn-primary">Start Planning</a>
+                                                <a href="#gallery" class="btn btn-secondary">See Photos</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="glide__slide hero-slide slide-2">
+                                <div class="hero-overlay">
+                                    <div class="shell hero-inner">
+                                        <div class="hero-copy">
+                                            <p class="hero-kicker">Landmarks • Nature • Culture</p>
+                                            <h2>Iconic Views</h2>
+                                            <p class="hero-text">
+                                            From Christ the Redeemer to Sugarloaf Mountain, Rio offers
+                                            some of the most recognizable scenery in the world.
+                                            </p>
+                                            <div class="hero-actions">
+                                                <a href="#highlights" class="btn btn-primary">Explore Highlights</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="glide__slide hero-slide slide-3">
+                                <div class="hero-overlay">
+                                    <div class="shell hero-inner">
+                                        <div class="hero-copy">
+                                            <p class="hero-kicker">Lifestyle • Sunsets • Ocean</p>
+                                            <h2>Beach Energy</h2>
+                                            <p class="hero-text">
+                                            Spend your days between Ipanema, Copacabana, scenic cafés,
+                                            and memorable sunset spots across the city.
+                                            </p>
+                                            <div class="hero-actions">
+                                                <a href="#map-section" class="btn btn-primary">Open Map</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="glide__bullets hero-bullets" data-glide-el="controls[nav]">
+                        <button class="glide__bullet" data-glide-dir="=0" aria-label="Slide 1"></button>
+                        <button class="glide__bullet" data-glide-dir="=1" aria-label="Slide 2"></button>
+                        <button class="glide__bullet" data-glide-dir="=2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OVERVIEW -->
+            <section class="section shell" id="overview">
+                <div class="section-head" data-aos="fade-up">
+                    <p class="section-kicker">Overview</p>
+                    <h2>Why visit Rio?</h2>
+                </div>
+
+                <div class="overview-grid">
+                    <div class="overview-copy" data-aos="fade-up" data-aos-delay="100">
+                    <p>
+                        Rio de Janeiro blends urban life with natural scenery. Visitors can
+                        enjoy famous landmarks, tropical beaches, scenic viewpoints, and a
+                        lively local atmosphere in a single destination.
+                    </p>
+                    <p>
+                        It works well for travelers who want both relaxation and activity:
+                        sightseeing during the day, local food in the evening, and beaches
+                        or outdoor experiences throughout the trip.
+                    </p>
+                    </div>
+
+                    <div class="stats-panel" data-aos="zoom-in" data-aos-delay="200">
+                        <article class="stat-card">
+                            <h3>Top vibe</h3>
+                            <p>Energetic and scenic</p>
+                        </article>
+                        <article class="stat-card">
+                            <h3>Best season</h3>
+                            <p>Warm and sunny months</p>
+                        </article>
+                        <article class="stat-card">
+                            <h3>Ideal stay</h3>
+                            <p>2 to 4 days</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HIGHLIGHTS -->
+            <section class="section section-dark" id="highlights">
+                <div class="shell">
+                    <div class="section-head" data-aos="fade-up">
+                        <p class="section-kicker">Highlights</p>
+                        <h2>What to experience</h2>
+                    </div>
+
+                    <div class="feature-grid">
+                        <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                            <h3>Christ the Redeemer</h3>
+                            <p>One of the city’s most iconic landmarks with panoramic views.</p>
+                        </article>
+
+                        <article class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Sugarloaf Mountain</h3>
+                            <p>A cable car ride and one of the best viewpoints in Rio.</p>
+                        </article>
+
+                        <article class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                            <h3>Copacabana Beach</h3>
+                            <p>Classic shoreline, promenade walks, and a lively atmosphere.</p>
+                        </article>
+
+                        <article class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                            <h3>Ipanema</h3>
+                            <p>Beach culture, local cafés, stylish energy, and famous sunsets.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GALLERY -->
+            <section class="section shell" id="gallery">
+                <div class="section-head" data-aos="fade-up">
+                    <p class="section-kicker">Gallery</p>
+                    <h2>Travel inspiration</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <a href="css/assets/images/gallery1.jpg" data-lightbox="rio-gallery" data-title="Rio coastline" class="gallery-item" data-aos="zoom-in">
+                    <img src="css/assets/images/gallery1.jpg" alt="Rio coastline view"></a>
+
+                    <a href="css/assets/images/gallery2.jpg" data-lightbox="rio-gallery" data-title="Sugarloaf Mountain" class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="css/assets/images/gallery2.jpg" alt="Sugarloaf Mountain"></a>
+
+                    <a href="css/assets/images/gallery3.jpg" data-lightbox="rio-gallery" data-title="Copacabana Beach" class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="css/assets/images/gallery3.jpg" alt="Copacabana Beach"></a>
+
+                    <a href="css/assets/images/gallery4.jpeg" data-lightbox="rio-gallery" data-title="Christ the Redeemer" class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="css/assets/images/gallery4.jpeg" alt="Christ the Redeemer"></a>
+                </div>
+            </section>
+
+            <!-- MAP -->
+            <section class="section section-soft" id="map-section">
+                <div class="shell">
+                    <div class="section-head" data-aos="fade-up">
+                        <p class="section-kicker">Map</p>
+                        <h2>Key places in Rio</h2>
+                    </div>
+
+                    <div class="map-layout">
+                        <div class="map-copy" data-aos="fade-right">
+                            <p>
+                            Use the map to locate a few of Rio’s best-known destinations and
+                            plan a route around sightseeing, beaches, and viewpoints.
+                            </p>
+                            <ul class="map-list">
+                            <li>Christ the Redeemer</li>
+                            <li>Sugarloaf Mountain</li>
+                            <li>Copacabana Beach</li>
+                            <li>Ipanema</li>
+                            </ul>
+                        </div>
+
+                    <div id="map" data-aos="fade-left" data-aos-delay="150"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PLAN -->
+            <section class="section shell" id="plan">
+                <div class="section-head" data-aos="fade-up">
+                    <p class="section-kicker">Trip Plan</p>
+                    <h2>Suggested 2-day itinerary</h2>
+                </div>
+
+                <div class="plan-grid">
+                    <article class="plan-card" data-aos="fade-up" data-aos-delay="100">
+                        <span class="plan-day">Day 1</span>
+                        <h3>Landmarks and viewpoints</h3>
+                        <p>
+                            Start with Christ the Redeemer, have lunch in Santa Teresa, and end
+                            the afternoon at Sugarloaf Mountain.
+                        </p>
+                    </article>
+
+                    <article class="plan-card" data-aos="fade-up" data-aos-delay="200">
+                        <span class="plan-day">Day 2</span>
+                        <h3>Beaches and local spots</h3>
+                        <p>
+                            Spend the day around Copacabana or Ipanema, explore nearby cafés,
+                            and watch the sunset by the ocean.
+                        </p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="shell footer-grid">
+                <div class="footer-brand">
+                    <h3>Discover Rio</h3>
+                    <p>
+                        A travel inspiration page highlighting landmarks, beaches, local culture,
+                        and planning tools for visiting Rio de Janeiro.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#highlights">Highlights</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#map-section">Map</a></li>
+                        <li><a href="#plan">Plan</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-libraries">
+                    <h4>Libraries Used</h4>
+                    <ul>
+                        <li>Glide.js</li>
+                        <li>Lightbox2</li>
+                        <li>AOS</li>
+                        <li>Leaflet</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom shell">
+                <p>INM420SBB JS Libraries Assignment • Travel / Vacation Page</p>
+                <p>Designed and developed by Adeline Lima</p>
+            </div>
+        </footer>
+
+        <!-- jQuery required for Lightbox2 -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <!-- Glide -->
+        <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+
+        <!-- Lightbox -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox-plus-jquery.min.js"></script>
+
+        <!-- AOS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+        <!-- Leaflet -->
+        <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
